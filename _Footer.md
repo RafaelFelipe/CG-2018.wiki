@@ -1,0 +1,1 @@
+Aparentemente o código não apresenta um bom funcionamento no google chrome
