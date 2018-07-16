@@ -3,3 +3,6 @@
 O projeto descrito aqui destina-se ao aprendizado e prática de Computação Gráfica.
 
 Para melhor desenvolvimento, o projeto foi separado em fases. A descrição de cada fase desenvolvida até o dado momento encontra-se nesta wiki.
+
+1. [Fase 1.](https://github.com/RafaelFelipe/CG-2018/wiki/Fase-1)
+2. [Fase 2.](https://github.com/RafaelFelipe/CG-2018/wiki/Fase-2)
