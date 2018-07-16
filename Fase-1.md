@@ -1,5 +1,5 @@
 # Fase 1 (18/04)
-A primeira fase consiste na visualização de um modelo mais complexo do que os apresentados em aula (maior número de vértices e faces) utilizando uma definição explícita dos dois shaders (Vertex Shader e Fragment Shader). Esse objeto pode ser obtido a partir de um arquivo, como o caso de arquivos .obj.
+A primeira fase consiste na visualização de um modelo mais complexo do que os apresentados em aula (maior número de vértices e faces) utilizando uma definição explícita de dois shaders (Vertex Shader e Fragment Shader). Esse objeto pode ser obtido a partir de um arquivo, como o caso de arquivos .obj.
 
 ## O que foi utilizado?
 * Javascript para utilizar o WebGL, mais especificamente a biblioteca three.js;
