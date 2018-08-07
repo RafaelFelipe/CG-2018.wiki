@@ -8,3 +8,5 @@ Para melhor desenvolvimento, o projeto foi separado em fases. A descrição de c
 2. Detalhes sobre a [fase 2.](https://github.com/RafaelFelipe/CG-2018/wiki/Fase-2)
 3. Detalhes sobre a [fase 3.](https://github.com/RafaelFelipe/CG-2018/wiki/Fase-3)
 4. Detalhes sobre a [fase 4.](https://github.com/RafaelFelipe/CG-2018/wiki/Fase-4)
+
+[Instruções de uso](https://github.com/RafaelFelipe/CG-2018/wiki/Instruções)
